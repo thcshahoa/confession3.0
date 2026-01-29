@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Nội quy & Biểu mẫu</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #dff5ea, #f4fff9);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .box {
+            background: #e9fff3;
+            border: 2px solid #2ecc71;
+            border-radius: 18px;
+            width: 90%;
+            max-width: 600px;
+            padding: 25px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+            animation: fadeUp 0.8s ease;
+        }
+
+        h1 {
+            text-align: center;
+            color: #1e8449;
+            margin-bottom: 15px;
+        }
+
+        .rule {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+
+        .rule h3 {
+            margin-top: 0;
+            color: #27ae60;
+        }
+
+        .rule ul {
+            padding-left: 20px;
+        }
+
+        .rule li {
+            margin-bottom: 8px;
+        }
+
+        .btn {
+            width: 100%;
+            padding: 14px;
+            border: none;
+            border-radius: 30px;
+            background: #2ecc71;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #27ae60;
+            transform: scale(1.03);
+        }
+
+        .note {
+            text-align: center;
+            margin-top: 10px;
+            font-size: 13px;
+            color: #555;
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h1>NỘI QUY GỬI BIỂU MẪU</h1>
+
+    <div class="rule">
+        <h3>📌 Vui lòng đọc kỹ</h3>
+        <ul>
+            <li>Điền thông tin trung thực, chính xác.</li>
+            <li>Không spam, không gửi nội dung sai mục đích.</li>
+            <li>Mỗi người chỉ gửi 1 lần.</li>
+            <li>Vi phạm nội quy sẽ không được xét.</li>
+        </ul>
+    </div>
+
+    <button class="btn" onclick="goForm()">
+        👉 Đi vào biểu mẫu
+    </button>
+
+    <div class="note">
+        Sau khi bấm, bạn sẽ được chuyển sang Google Form
+    </div>
+</div>
+
+<script>
+    function goForm() {
+        window.location.href =
+            "https://docs.google.com/forms/d/e/1FAIpQLSfvqWiO-6KqAsoDLovmwU92HMQHsGsx_VBY-8MIZKpGCHCRgA/viewform";
+    }
+</script>
+
+</body>
+</html>
